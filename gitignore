@@ -1,0 +1,4 @@
+DATOS/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
